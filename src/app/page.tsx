@@ -137,8 +137,8 @@ export default function Home() {
           <button className="language-switch" onClick={() => setLocale(locale === "pt" ? "en" : "pt")} aria-label="Change language">
             <Globe2 size={15} /> {locale === "pt" ? "PT" : "EN"} <span className="language-divider">/</span> {locale === "pt" ? "EN" : "PT"}
           </button>
-          <a className="sign-in" href="#membership">{t.signIn}</a>
-          <a className="button button-small" href="#membership">{t.join}<ArrowUpRight size={15} /></a>
+          <a className="sign-in" href="/login">{t.signIn}</a>
+          <a className="button button-small" href="/login?mode=signup">{t.join}<ArrowUpRight size={15} /></a>
         </div>
         <button className="mobile-menu" onClick={() => setMenuOpen(!menuOpen)} aria-label={menuOpen ? "Close menu" : "Open menu"}>
           {menuOpen ? <X size={21} /> : <Menu size={21} />}
@@ -227,7 +227,7 @@ export default function Home() {
         <Crown className="membership-crown" size={30} strokeWidth={1.1} />
         <h2>{t.plansTitle}</h2>
         <p>{t.plansText}</p>
-        <a className="button" href="mailto:hello@markys.club?subject=MARKYS%20CLUB">{t.notify}<ArrowRight size={17} /></a>
+        <a className="button" href="/login?mode=signup">{t.notify}<ArrowRight size={17} /></a>
         <span className="coming-soon">{t.soon}</span>
       </section>
 
